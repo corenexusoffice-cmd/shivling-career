@@ -1,0 +1,7 @@
+Run the website on your desktop
+1. Right-click the zip and choose Extract All (on a Mac, double-click it).
+2. Open the extracted folder and double-click index.html.
+3. Submitted applications: open applications.html in the same browser.
+
+No installation is needed. Without internet the site uses your system font.
+Applications stay in that browser only until you add Supabase keys in js/config.js.

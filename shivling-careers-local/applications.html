@@ -1,0 +1,8 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1,viewport-fit=cover'><title>Saved applications | Shivling Supermarket Careers</title><link rel=icon href=images/favicon.png><link href='https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&display=swap' rel=stylesheet><link rel=stylesheet href=css/style.css></head><body>
+<main class=panel style="max-width:1100px"><h1>Saved applications</h1><p>Applications saved in this browser on this computer.</p><div style="overflow-x:auto;margin-top:16px"><table id=t cellpadding=8></table></div></main>
+<script>
+const all=JSON.parse(localStorage.getItem('applications')||'[]');
+if(!all.length)t.insertRow().insertCell().textContent='No applications yet.';
+else{const k=Object.keys(all[0]),head=t.insertRow();k.forEach(x=>head.insertCell().textContent=x.replace('_',' '));
+ all.forEach(a=>{const r=t.insertRow();k.forEach(x=>r.insertCell().textContent=a[x])})}
+</script></body></html>
